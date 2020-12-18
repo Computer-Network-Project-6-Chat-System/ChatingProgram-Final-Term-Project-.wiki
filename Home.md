@@ -1,9 +1,10 @@
 Welcome to the ChatingProgram-Final-Term-Project- wiki!
 
 first - Create Database
--db id is root, pw is projectGroup6
--"use userinfo;"
--"CREATE TABLE information(
+1. db id is root, pw is projectGroup6
+2. use userinfo;
+
+3. CREATE TABLE information(
 ID VARCHAR(20) PRIMARY KEY NOT NULL,
 NickName VARCHAR(20) NOT NULL,
 Name VARCHAR(20) NOT NULL,
@@ -13,4 +14,4 @@ StatusMessage VARCHAR(100),
 ConnectionStatus VARCHAR(7) DEFAULT "offline",
 LatestAccess datetime DEFAULT NOW(),
 PW VARCHAR(100) NOT NULL
-);" create table
+);
